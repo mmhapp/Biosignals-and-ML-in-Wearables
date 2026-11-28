@@ -1,4 +1,4 @@
-# Biosignal Analytics
+# LLM Biosignals
 
 This umbrella repository links projects on [BP and EEG Analysis](https://github.com/mmhapp/BP-and-EEG-Analysis), [ECG, PCG, and SCG Analysis](https://github.com/mmhapp/ECG-PCG-and-SCG-Analysis), [EEG Analysis](https://github.com/mmhapp/EEG-Analysis), and [Apple Health](https://github.com/mmhapp/Apple-Health). Projects include cardiovascular biosignals (BP, ECG, PCG, SCG) and neurological biosignals (EEG).
 
