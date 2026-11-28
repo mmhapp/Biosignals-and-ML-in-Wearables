@@ -11,3 +11,5 @@ This umbrella repository links projects on [BP and EEG Analysis](https://github.
 [ECG, PCG, and SCG Analysis](https://github.com/mmhapp/ECG-PCG-and-SCG-Analysis) contains a Jupyter notebooks for ECG, PCG, and SCG analysis. It Includes filtering, peak detection functions, spectral analysis, and feature extraction methods for cardiovascular biosignals.
 
 [EEG Analysis](https://github.com/mmhapp/EEG-Analysis) contains a MATLAB pipeline for EEG preprocessing, ICA, ERP analysis, and statistical testing. In addition, a statistical analysis with t-test is done: aware vs. unaware perception of tones.
+
+[Apple Health](https://github.com/mmhapp/Apple-Health) contains an ETL pipeline and an agentic AI for Apple Watch sensor data. ETL consist go acquisition, processing, and a local LLM for cardiovascular parameters and ECG signals.
