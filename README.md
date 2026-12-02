@@ -13,3 +13,7 @@ This umbrella repository links projects on [BP and EEG Analysis](https://github.
 [EEG Analysis](https://github.com/mmhapp/EEG-Analysis) contains a MATLAB pipeline for EEG preprocessing, ICA, ERP analysis, and statistical testing. In addition, a statistical analysis with t-test is done: aware vs. unaware perception of tones.
 
 ! lisää C
+
+[SCG and GCG Cardiac Activity](https://github.com/mmhapp/SCG-and-GCG-Cardiac-Activity)
+
+[AFib Detection from ECG](https://github.com/mmhapp/AFib-Detection-from-ECG)
