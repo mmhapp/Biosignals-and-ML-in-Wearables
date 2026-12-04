@@ -1,4 +1,4 @@
-# Biosignals-and-ML-in-Wearables
+# Biosignals and ML in Wearables
 
 This umbrella repository links projects on [BP and EEG Analysis](https://github.com/mmhapp/BP-and-EEG-Analysis), [ECG, PCG, and SCG Analysis](https://github.com/mmhapp/ECG-PCG-and-SCG-Analysis), and [EEG Analysis](https://github.com/mmhapp/EEG-Analysis). Projects include cardiovascular biosignals (BP, ECG, PCG, SCG) and neurological biosignals (EEG).
 
