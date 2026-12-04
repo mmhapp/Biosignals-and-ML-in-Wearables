@@ -1,9 +1,6 @@
 '''
-Biosignal Analytics utility placeholders
-See linked repositories for full pipelines:
-https://github.com/mmhapp/EEG-Analysis
-https://github.com/mmhapp/BP-and-EEG-Analysis
-https://github.com/mmhapp/ECG-PCG-and-SCG-Analysis
+Utility placeholders
+See linked repositories for full pipelines
 '''
 
 def placeholder():
