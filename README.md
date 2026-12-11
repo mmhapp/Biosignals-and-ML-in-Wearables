@@ -8,7 +8,7 @@ This umbrella repository links projects on [AFib Detection from ECG](https://git
 
 [AFib Detection from ECG](https://github.com/mmhapp/AFib-Detection-from-ECG) contains a machine learning (ML) method for identifying atrial fibrillation (AFib) from electrocardiography (ECG). Method is K-Nearest Neighbour (KNN).
 
-[BP and EEG Correlation](https://github.com/mmhapp/BP-and-EEG-Correlation) contains a pipeline for electroencephalography (EE) and blood pressure (BP) analysis. Signals are filtered and segmented, frequency bands are extracted, and Spearman correlations are calculated.
+[BP and EEG Correlation](https://github.com/mmhapp/BP-and-EEG-Correlation) contains a pipeline for electroencephalography (EEG) and blood pressure (BP) analysis. Signals are filtered and segmented, frequency bands are extracted, and Spearman correlations are calculated.
 
 [ECG and PPG Data Analysis](https://github.com/mmhapp/ECG-and-PPG-Data-Analysis) contains ECG and photoplethysmography (PPG) through pipelines. Also, examples in C and LTspice acquisition, instrumentation, sensors, and circuit simulation.
 
